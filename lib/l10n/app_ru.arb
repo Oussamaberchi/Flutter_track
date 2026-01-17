@@ -1,0 +1,79 @@
+{
+  "@@locale": "ru",
+  "@segmentCommon": {
+    "---------": "---------",
+    "description": "Общие сроки"
+  },
+  "positiveResponse": "Да",
+  "@segmentExamples": {
+    "---------": "---------",
+    "description": "Примеры"
+  },
+  "examplesTitle": "Примеры",
+  "examplesLocalizationTitle": "Примеры локализации",
+  "string": "Привет, {name}!",
+  "@string": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "weekDay": "{date}",
+  "@weekDay": {
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "E"
+      }
+    }
+  },
+  "dateAndTime": "{date}, {time}",
+  "@dateAndTime": {
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "MMMMd"
+      },
+      "time": {
+        "type": "DateTime",
+        "format": "jm"
+      }
+    }
+  },
+  "inboxCount": "{count, plural, zero{У вас нет новых сообщений} one{У вас 1 новое ообщение} other{У вас {count} новых сообщений}}",
+  "@inboxCount": {
+    "description": "Количетво сообщений",
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "@segmentTempScreen": {
+    "---------": "---------",
+    "description": "Temp screen"
+  },
+  "tempScreenDashNavBarItemLabel": "Dash экран",
+  "tempScreenInfoNavBarItemLabel": "Инфо экран",
+  "tempScreenDebugNavBarItemLabel": "Дебаг экран",
+  "@segmentDebugScreen": {
+    "---------": "---------",
+    "description": "Дебаг экран"
+  },
+  "debugScreenTitle": "Экран отладки",
+  "debugScreenServerSubtitle": "Сервер",
+  "debugScreenServerConnectButton": "Переключить сервер",
+  "debugScreenProxySubtitle": "Прокси",
+  "debugScreenProxyInfo": "Активирует передачу через прокси сервер.",
+  "debugScreenProxyEditTextLabel": "Введите адресс прокси сервера",
+  "debugScreenProxyConnectButton": "Подключить",
+  "debugScreenThemeSubtitle": "Тема приложения",
+  "debugScreenThemeLight": "Светлая тема",
+  "debugScreenThemeDark": "Темная темя",
+  "debugScreenThemeSystem": "Системная тема",
+  "debugScreenUikitNavigateButton": "Открыть UIKit",
+  "@segmentFeatureExample": {
+    "---------": "---------",
+    "description": "Пример фичи"
+  },
+  "featureExampleFailedLoadIpMessage": "Не удалось загрузить IP-адрес"
+}
